@@ -1,0 +1,39 @@
+key	template
+colour.blue	Democrats and Democratic-aligned committees
+colour.red	Republicans and Republican-aligned committees
+colour.grey	no party side
+row.part	{usd}
+1.kicker	REID HOFFMAN'S POLITICAL GIVING ON THE PUBLIC RECORD
+1.title1	Reid Hoffman's political giving on the public record: more than {head_m}.
+1.title2.blue	At least {blue_m} ({blue_pct}) to Democrats and Democratic-aligned committees;
+1.title2.red	{red_usd} ({red_pct}) to Republicans and Republican-aligned committees;
+1.title2.grey	{grey_m} ({grey_pct}) with no party side.
+1.big.num	{floor_m}
+1.big.label	in {lines} lines of public filings, election cycles {first_cycle} to {last_cycle}
+1.rows.head	BY KIND OF RECIPIENT, LARGEST FIRST, ON ONE SCALE · EVERY FIGURE IS A FLOOR
+1.row.name	{name}
+1.row.usd	{usd}
+1.row.lines	{lines} gift lines
+1.row.lines.one	{lines} gift line
+1.row.lines.own	{lines} spending lines
+1.row.lines.own.one	{lines} spending line
+1.foot.1	Every gift line here is counted the same way by two independent counts of the public filings (FEC, IRS Form 8872, state agencies).
+1.foot.2	Lines the two counts read differently are left out until ruled, so the true total is higher; they are listed in the repository.
+1.foot.3	Gifts to 501(c)(4) groups are on no public file.
+2.kicker	REID HOFFMAN'S POLITICAL GIVING, BY RECIPIENT
+2.page	{page} / {pages}
+2.title1	His {n_top} largest recipients took at least {top_m}.
+2.sub	Ranks {lo} to {hi}. Each recipient's gifts summed over every cycle; bars on one scale across both cards. Every figure is a floor.
+2.row.name	{name}
+2.row.usd	{usd}
+2.sub.tie	{n_tie} recipients tie at rank {rank}; each is shown.
+2.row.gloss	({gloss})
+2.row.meta	{kind} · {cycles}
+2.row.split	its side differs between cycles
+3.kicker	REID HOFFMAN'S POLITICAL GIVING, REPUBLICAN SIDE
+3.title1	{n_red} Republican-side recipients took at least {red_usd}.
+3.sub	Every one of them, largest first, with the dates of the gifts.
+3.row.name	{name}
+3.row.usd	{usd}
+3.row.meta	{kind} · {dates}
+foot.short	Counted the same way by two independent counts of the public filings (FEC, IRS Form 8872, state agencies); lines they read differently are left out until ruled.

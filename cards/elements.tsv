@@ -1,0 +1,481 @@
+element	picture	kind	text	value	format	parent	table	row	source
+1.kicker	1	text	REID HOFFMAN'S POLITICAL GIVING ON THE PUBLIC RECORD		template:1.kicker				
+1.title1.head_m	1	number	$150 million	150936624.29	usd_head	1.title1	by_category_colour.tsv	by_category_colour.tsv | category=ALL;colour=ALL;cycle=ALL | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["ALL"], "cycle": ["ALL"]}}
+1.title1	1	text	Reid Hoffman's political giving on the public record: more than $150 million.		template:1.title1				
+1.title2.blue.blue_m	1	number	$137.5 million	137525794.88	usd_m	1.title2.blue	by_category_colour.tsv	by_category_colour.tsv | category=ALL;colour=blue;cycle=ALL | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["blue"], "cycle": ["ALL"]}}
+1.title2.blue.blue_pct	1	number	91.1%		pct	1.title2.blue	ratio	by_category_colour.tsv | category=ALL;colour=blue;cycle=ALL | dollars (sum) / by_category_colour.tsv | category=ALL;colour=ALL;cycle=ALL | dollars (sum)	{"num": {"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["blue"], "cycle": ["ALL"]}}, "den": {"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["ALL"], "cycle": ["ALL"]}}}
+1.title2.blue	1	text	At least $137.5 million (91.1%) to Democrats and Democratic-aligned committees;		template:1.title2.blue				
+1.title2.red.red_usd	1	number	$970,304	970304.41	usd0	1.title2.red	by_category_colour.tsv	by_category_colour.tsv | category=ALL;colour=red;cycle=ALL | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["red"], "cycle": ["ALL"]}}
+1.title2.red.red_pct	1	number	0.6%		pct	1.title2.red	ratio	by_category_colour.tsv | category=ALL;colour=red;cycle=ALL | dollars (sum) / by_category_colour.tsv | category=ALL;colour=ALL;cycle=ALL | dollars (sum)	{"num": {"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["red"], "cycle": ["ALL"]}}, "den": {"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["ALL"], "cycle": ["ALL"]}}}
+1.title2.red	1	text	$970,304 (0.6%) to Republicans and Republican-aligned committees;		template:1.title2.red				
+1.title2.grey.grey_m	1	number	$12.4 million	12440525.00	usd_m	1.title2.grey	by_category_colour.tsv	by_category_colour.tsv | category=ALL;colour=grey;cycle=ALL | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["grey"], "cycle": ["ALL"]}}
+1.title2.grey.grey_pct	1	number	8.2%		pct	1.title2.grey	ratio	by_category_colour.tsv | category=ALL;colour=grey;cycle=ALL | dollars (sum) / by_category_colour.tsv | category=ALL;colour=ALL;cycle=ALL | dollars (sum)	{"num": {"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["grey"], "cycle": ["ALL"]}}, "den": {"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["ALL"], "cycle": ["ALL"]}}}
+1.title2.grey	1	text	$12.4 million (8.2%) with no party side.		template:1.title2.grey				
+1.big.num.floor_m	1	number	$150.9 million+	150936624.29	usd_m_plus	1.big.num	by_category_colour.tsv	by_category_colour.tsv | category=ALL;colour=ALL;cycle=ALL | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["ALL"], "colour": ["ALL"], "cycle": ["ALL"]}}
+1.big.num	1	text	$150.9 million+		template:1.big.num				
+1.big.label.lines	1	number	1,127	1127	int	1.big.label	lines.tsv	lines.tsv |  | line_key (count)	{"t": "lines.tsv", "col": "line_key", "agg": "count", "where": {}}
+1.big.label.first_cycle	1	number	2007-2008	2008	cycle	1.big.label	by_category_colour.tsv	by_category_colour.tsv | category=ALL;colour=ALL;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | cycle (min)	{"t": "by_category_colour.tsv", "col": "cycle", "agg": "min", "where": {"category": ["ALL"], "colour": ["ALL"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.big.label.last_cycle	1	number	2025-2026	2026	cycle	1.big.label	by_category_colour.tsv	by_category_colour.tsv | category=ALL;colour=ALL;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | cycle (max)	{"t": "by_category_colour.tsv", "col": "cycle", "agg": "max", "where": {"category": ["ALL"], "colour": ["ALL"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.big.label	1	text	in 1,127 lines of public filings, election cycles 2007-2008 to 2025-2026		template:1.big.label				
+1.rows.head	1	text	BY KIND OF RECIPIENT, LARGEST FIRST, ON ONE SCALE · EVERY FIGURE IS A FLOOR		template:1.rows.head				
+1.row.super_pacs.usd.usd	1	number	$59,806,385	59806385.00	usd0	1.row.super_pacs.usd	by_category_colour.tsv	by_category_colour.tsv | category=super_pacs;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["super_pacs"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.super_pacs.usd	1	text	$59,806,385		template:1.row.usd				
+1.row.super_pacs.name.name	1	name	Super PACs		text	1.row.super_pacs.name			
+1.row.super_pacs.name	1	text	Super PACs		template:1.row.name				
+1.row.super_pacs.lines.lines	1	number	73	73	int	1.row.super_pacs.lines	by_category_colour.tsv	by_category_colour.tsv | category=super_pacs;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["super_pacs"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.super_pacs.lines	1	text	73 gift lines		template:1.row.lines				
+1.row.super_pacs.part.red.usd	1	number	$650,000	650000.00	usd0	1.row.super_pacs.part.red	by_category_colour.tsv	by_category_colour.tsv | category=super_pacs;colour=red;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["super_pacs"], "colour": ["red"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.super_pacs.part.red	1	text	$650,000		template:row.part				
+1.row.super_pacs.part.grey.usd	1	number	$5,025,000	5025000.00	usd0	1.row.super_pacs.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=super_pacs;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["super_pacs"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.super_pacs.part.grey	1	text	$5,025,000		template:row.part				
+1.row.hybrid_pacs.usd.usd	1	number	$36,826,623	36826623.86	usd0	1.row.hybrid_pacs.usd	by_category_colour.tsv	by_category_colour.tsv | category=hybrid_pacs;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["hybrid_pacs"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.hybrid_pacs.usd	1	text	$36,826,623		template:1.row.usd				
+1.row.hybrid_pacs.name.name	1	name	Hybrid PACs		text	1.row.hybrid_pacs.name			
+1.row.hybrid_pacs.name	1	text	Hybrid PACs		template:1.row.name				
+1.row.hybrid_pacs.lines.lines	1	number	77	77	int	1.row.hybrid_pacs.lines	by_category_colour.tsv	by_category_colour.tsv | category=hybrid_pacs;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["hybrid_pacs"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.hybrid_pacs.lines	1	text	77 gift lines		template:1.row.lines				
+1.row.hybrid_pacs.part.red.usd	1	number	$250,000	250000.00	usd0	1.row.hybrid_pacs.part.red	by_category_colour.tsv	by_category_colour.tsv | category=hybrid_pacs;colour=red;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["hybrid_pacs"], "colour": ["red"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.hybrid_pacs.part.red	1	text	$250,000		template:row.part				
+1.row.hybrid_pacs.part.grey.usd	1	number	$40,000	40000.00	usd0	1.row.hybrid_pacs.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=hybrid_pacs;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["hybrid_pacs"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.hybrid_pacs.part.grey	1	text	$40,000		template:row.part				
+1.row.states.usd.usd	1	number	$32,064,034	32064034.97	usd0	1.row.states.usd	by_category_colour.tsv	by_category_colour.tsv | category=state_AZ|state_CA|state_CO|state_FL|state_GA|state_HI|state_IA|state_IL|state_IN|state_LA|state_MA|state_MD|state_MI|state_NC|state_NJ|state_NY|state_OH|state_OR|state_PA|state_RI|state_VA|state_VT|state_WI;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["state_AZ", "state_CA", "state_CO", "state_FL", "state_GA", "state_HI", "state_IA", "state_IL", "state_IN", "state_LA", "state_MA", "state_MD", "state_MI", "state_NC", "state_NJ", "state_NY", "state_OH", "state_OR", "state_PA", "state_RI", "state_VA", "state_VT", "state_WI"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.states.usd	1	text	$32,064,034		template:1.row.usd				
+1.row.states.name.name	1	name	State committees and candidates		text	1.row.states.name			
+1.row.states.name	1	text	State committees and candidates		template:1.row.name				
+1.row.states.lines.lines	1	number	233	233	int	1.row.states.lines	by_category_colour.tsv	by_category_colour.tsv | category=state_AZ|state_CA|state_CO|state_FL|state_GA|state_HI|state_IA|state_IL|state_IN|state_LA|state_MA|state_MD|state_MI|state_NC|state_NJ|state_NY|state_OH|state_OR|state_PA|state_RI|state_VA|state_VT|state_WI;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["state_AZ", "state_CA", "state_CO", "state_FL", "state_GA", "state_HI", "state_IA", "state_IL", "state_IN", "state_LA", "state_MA", "state_MD", "state_MI", "state_NC", "state_NJ", "state_NY", "state_OH", "state_OR", "state_PA", "state_RI", "state_VA", "state_VT", "state_WI"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.states.lines	1	text	233 gift lines		template:1.row.lines				
+1.row.states.part.red.usd	1	number	$23,504	23504.41	usd0	1.row.states.part.red	by_category_colour.tsv	by_category_colour.tsv | category=state_AZ|state_CA|state_CO|state_FL|state_GA|state_HI|state_IA|state_IL|state_IN|state_LA|state_MA|state_MD|state_MI|state_NC|state_NJ|state_NY|state_OH|state_OR|state_PA|state_RI|state_VA|state_VT|state_WI;colour=red;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["state_AZ", "state_CA", "state_CO", "state_FL", "state_GA", "state_HI", "state_IA", "state_IL", "state_IN", "state_LA", "state_MA", "state_MD", "state_MI", "state_NC", "state_NJ", "state_NY", "state_OH", "state_OR", "state_PA", "state_RI", "state_VA", "state_VT", "state_WI"], "colour": ["red"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.states.part.red	1	text	$23,504		template:row.part				
+1.row.states.part.grey.usd	1	number	$3,274,525	3274525.00	usd0	1.row.states.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=state_AZ|state_CA|state_CO|state_FL|state_GA|state_HI|state_IA|state_IL|state_IN|state_LA|state_MA|state_MD|state_MI|state_NC|state_NJ|state_NY|state_OH|state_OR|state_PA|state_RI|state_VA|state_VT|state_WI;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["state_AZ", "state_CA", "state_CO", "state_FL", "state_GA", "state_HI", "state_IA", "state_IL", "state_IN", "state_LA", "state_MA", "state_MD", "state_MI", "state_NC", "state_NJ", "state_NY", "state_OH", "state_OR", "state_PA", "state_RI", "state_VA", "state_VT", "state_WI"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.states.part.grey	1	text	$3,274,525		template:row.part				
+1.row.joint.usd.usd	1	number	$6,904,171	6904171.62	usd0	1.row.joint.usd	by_category_colour.tsv	by_category_colour.tsv | category=joint;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["joint"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.joint.usd	1	text	$6,904,171		template:1.row.usd				
+1.row.joint.name.name	1	name	Joint fundraising committees		text	1.row.joint.name			
+1.row.joint.name	1	text	Joint fundraising committees		template:1.row.name				
+1.row.joint.lines.lines	1	number	75	75	int	1.row.joint.lines	by_category_colour.tsv	by_category_colour.tsv | category=joint;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["joint"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.joint.lines	1	text	75 gift lines		template:1.row.lines				
+1.row.joint.part.red.usd	1	number	$20,000	20000.00	usd0	1.row.joint.part.red	by_category_colour.tsv	by_category_colour.tsv | category=joint;colour=red;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["joint"], "colour": ["red"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.joint.part.red	1	text	$20,000		template:row.part				
+1.row.irs_527.usd.usd	1	number	$5,110,399	5110399.00	usd0	1.row.irs_527.usd	by_category_colour.tsv	by_category_colour.tsv | category=irs_527;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["irs_527"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.irs_527.usd	1	text	$5,110,399		template:1.row.usd				
+1.row.irs_527.name.name	1	name	IRS 527 organizations		text	1.row.irs_527.name			
+1.row.irs_527.name	1	text	IRS 527 organizations		template:1.row.name				
+1.row.irs_527.lines.lines	1	number	31	31	int	1.row.irs_527.lines	by_category_colour.tsv	by_category_colour.tsv | category=irs_527;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["irs_527"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.irs_527.lines	1	text	31 gift lines		template:1.row.lines				
+1.row.irs_527.part.grey.usd	1	number	$3,550,400	3550400.00	usd0	1.row.irs_527.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=irs_527;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["irs_527"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.irs_527.part.grey	1	text	$3,550,400		template:row.part				
+1.row.own_spending.usd.usd	1	number	$4,514,212	4514212.00	usd0	1.row.own_spending.usd	by_category_colour.tsv	by_category_colour.tsv | category=own_spending;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["own_spending"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.own_spending.usd	1	text	$4,514,212		template:1.row.usd				
+1.row.own_spending.name.name	1	name	Hoffman's own independent spending		text	1.row.own_spending.name			
+1.row.own_spending.name	1	text	Hoffman's own independent spending		template:1.row.name				
+1.row.own_spending.lines.lines	1	number	8	8	int	1.row.own_spending.lines	by_category_colour.tsv	by_category_colour.tsv | category=own_spending;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["own_spending"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.own_spending.lines	1	text	8 spending lines		template:1.row.lines.own				
+1.row.party.usd.usd	1	number	$3,341,799	3341799.84	usd0	1.row.party.usd	by_category_colour.tsv	by_category_colour.tsv | category=party;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["party"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.party.usd	1	text	$3,341,799		template:1.row.usd				
+1.row.party.name.name	1	name	Party committees		text	1.row.party.name			
+1.row.party.name	1	text	Party committees		template:1.row.name				
+1.row.party.lines.lines	1	number	86	86	int	1.row.party.lines	by_category_colour.tsv	by_category_colour.tsv | category=party;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["party"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.party.lines	1	text	86 gift lines		template:1.row.lines				
+1.row.party.part.red.usd	1	number	$10,000	10000.00	usd0	1.row.party.part.red	by_category_colour.tsv	by_category_colour.tsv | category=party;colour=red;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["party"], "colour": ["red"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.party.part.red	1	text	$10,000		template:row.part				
+1.row.party.part.grey.usd	1	number	$25,000	25000.00	usd0	1.row.party.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=party;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["party"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.party.part.grey	1	text	$25,000		template:row.part				
+1.row.candidates.usd.usd	1	number	$1,365,648	1365648.00	usd0	1.row.candidates.usd	by_category_colour.tsv	by_category_colour.tsv | category=candidates;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["candidates"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.candidates.usd	1	text	$1,365,648		template:1.row.usd				
+1.row.candidates.name.name	1	name	Candidates		text	1.row.candidates.name			
+1.row.candidates.name	1	text	Candidates		template:1.row.name				
+1.row.candidates.lines.lines	1	number	423	423	int	1.row.candidates.lines	by_category_colour.tsv	by_category_colour.tsv | category=candidates;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["candidates"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.candidates.lines	1	text	423 gift lines		template:1.row.lines				
+1.row.candidates.part.red.usd	1	number	$13,900	13900.00	usd0	1.row.candidates.part.red	by_category_colour.tsv	by_category_colour.tsv | category=candidates;colour=red;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["candidates"], "colour": ["red"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.candidates.part.red	1	text	$13,900		template:row.part				
+1.row.candidates.part.grey.usd	1	number	$17,900	17900.00	usd0	1.row.candidates.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=candidates;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["candidates"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.candidates.part.grey	1	text	$17,900		template:row.part				
+1.row.other_federal.usd.usd	1	number	$699,950	699950.00	usd0	1.row.other_federal.usd	by_category_colour.tsv	by_category_colour.tsv | category=conduit_self|not_in_master|not_mapped;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["conduit_self", "not_in_master", "not_mapped"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.other_federal.usd	1	text	$699,950		template:1.row.usd				
+1.row.other_federal.name.name	1	name	Other federal		text	1.row.other_federal.name			
+1.row.other_federal.name	1	text	Other federal		template:1.row.name				
+1.row.other_federal.lines.lines	1	number	70	70	int	1.row.other_federal.lines	by_category_colour.tsv	by_category_colour.tsv | category=conduit_self|not_in_master|not_mapped;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["conduit_self", "not_in_master", "not_mapped"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.other_federal.lines	1	text	70 gift lines		template:1.row.lines				
+1.row.other_federal.part.grey.usd	1	number	$500,000	500000.00	usd0	1.row.other_federal.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=conduit_self|not_in_master|not_mapped;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["conduit_self", "not_in_master", "not_mapped"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.other_federal.part.grey	1	text	$500,000		template:row.part				
+1.row.pacs.usd.usd	1	number	$303,400	303400.00	usd0	1.row.pacs.usd	by_category_colour.tsv	by_category_colour.tsv | category=pacs;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["pacs"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.pacs.usd	1	text	$303,400		template:1.row.usd				
+1.row.pacs.name.name	1	name	PACs		text	1.row.pacs.name			
+1.row.pacs.name	1	text	PACs		template:1.row.name				
+1.row.pacs.lines.lines	1	number	15	15	int	1.row.pacs.lines	by_category_colour.tsv	by_category_colour.tsv | category=pacs;colour=blue|red|grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | lines (sum)	{"t": "by_category_colour.tsv", "col": "lines", "agg": "sum", "where": {"category": ["pacs"], "colour": ["blue", "red", "grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.pacs.lines	1	text	15 gift lines		template:1.row.lines				
+1.row.pacs.part.red.usd	1	number	$2,900	2900.00	usd0	1.row.pacs.part.red	by_category_colour.tsv	by_category_colour.tsv | category=pacs;colour=red;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["pacs"], "colour": ["red"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.pacs.part.red	1	text	$2,900		template:row.part				
+1.row.pacs.part.grey.usd	1	number	$7,700	7700.00	usd0	1.row.pacs.part.grey	by_category_colour.tsv	by_category_colour.tsv | category=pacs;colour=grey;cycle=2008|2010|2012|2014|2016|2018|2020|2022|2024|2026 | dollars (sum)	{"t": "by_category_colour.tsv", "col": "dollars", "agg": "sum", "where": {"category": ["pacs"], "colour": ["grey"], "cycle": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024", "2026"]}}
+1.row.pacs.part.grey	1	text	$7,700		template:row.part				
+1.1.foot.1	1	text	Every gift line here is counted the same way by two independent counts of the public filings (FEC, IRS Form 8872, state agencies).		template:1.foot.1				
+1.1.foot.2	1	text	Lines the two counts read differently are left out until ruled, so the true total is higher; they are listed in the repository.		template:1.foot.2				
+1.1.foot.3	1	text	Gifts to 501(c)(4) groups are on no public file.		template:1.foot.3				
+2.1.kicker	2.1	text	REID HOFFMAN'S POLITICAL GIVING, BY RECIPIENT		template:2.kicker				
+2.1.page.page	2.1	number	1	1	int	2.1.page			
+2.1.page.pages	2.1	number	2	2	int	2.1.page			
+2.1.page	2.1	text	1 / 2		template:2.page				
+2.1.title1.n_top	2.1	number	21	21	int	2.1.title1			
+2.1.title1.top_m	2.1	number	$121.2 million	121248852.62	usd_m	2.1.title1	recipients.tsv	recipients.tsv | destination_id=WI:300054|C00918268|C00495028|C00669259|C00804856|C00484642|C00915595|C90019498|C00752691|C00658476|PA:20160016|C00492140|C00857177|C00804823|C00786830|C00744946|EIN823276502|C00042366|EIN521304889|C00850040|C00701888 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["WI:300054", "C00918268", "C00495028", "C00669259", "C00804856", "C00484642", "C00915595", "C90019498", "C00752691", "C00658476", "PA:20160016", "C00492140", "C00857177", "C00804823", "C00786830", "C00744946", "EIN823276502", "C00042366", "EIN521304889", "C00850040", "C00701888"]}}
+2.1.title1	2.1	text	His 21 largest recipients took at least $121.2 million.		template:2.title1				
+2.1.sub.lo	2.1	number	1	1	int	2.1.sub			
+2.1.sub.hi	2.1	number	10	10	int	2.1.sub			
+2.1.sub	2.1	text	Ranks 1 to 10. Each recipient's gifts summed over every cycle; bars on one scale across both cards. Every figure is a floor.		template:2.sub				
+2.1.legend.blue	2.1	text	Democrats and Democratic-aligned committees		template:colour.blue				
+2.1.legend.red	2.1	text	Republicans and Republican-aligned committees		template:colour.red				
+2.1.legend.grey	2.1	text	no party side		template:colour.grey				
+B.top.01.id	2.1	name	WI:300054	WI:300054	text		recipients.tsv	recipients.tsv | destination_id=WI:300054 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["WI:300054"]}}
+B.top.01.rank	2.1	number	1.	1	int				
+B.top.01.usd.usd	2.1	number	$23,910,000	23910000.00	usd0	B.top.01.usd	recipients.tsv	recipients.tsv | destination_id=WI:300054 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["WI:300054"]}}
+B.top.01.usd	2.1	text	$23,910,000		template:2.row.usd				
+B.top.01.name.name	2.1	name	Democratic Party of Wisconsin	Democratic Party of Wisconsin	text	B.top.01.name			
+B.top.01.name	2.1	text	Democratic Party of Wisconsin		template:2.row.name				
+B.top.01.meta.kind	2.1	name	State committee (WI)		text	B.top.01.meta			
+B.top.01.meta.cycles	2.1	name	2019-2020 to 2025-2026		text	B.top.01.meta			
+B.top.01.meta	2.1	text	State committee (WI) · 2019-2020 to 2025-2026		template:2.row.meta				
+B.top.02.id	2.1	name	C00918268	C00918268	text		recipients.tsv	recipients.tsv | destination_id=C00918268 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00918268"]}}
+B.top.02.rank	2.1	number	2.	2	int				
+B.top.02.usd.usd	2.1	number	$16,500,000	16500000.00	usd0	B.top.02.usd	recipients.tsv	recipients.tsv | destination_id=C00918268 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00918268"]}}
+B.top.02.usd	2.1	text	$16,500,000		template:2.row.usd				
+B.top.02.name.name	2.1	name	Lone Star Rising PAC	Lone Star Rising PAC	text	B.top.02.name			
+B.top.02.name	2.1	text	Lone Star Rising PAC		template:2.row.name				
+B.top.02.meta.kind	2.1	name	Super PAC		text	B.top.02.meta			
+B.top.02.meta.cycles	2.1	name	2025-2026		text	B.top.02.meta			
+B.top.02.meta	2.1	text	Super PAC · 2025-2026		template:2.row.meta				
+B.top.03.id	2.1	name	C00495028	C00495028	text		recipients.tsv	recipients.tsv | destination_id=C00495028 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00495028"]}}
+B.top.03.rank	2.1	number	3.	3	int				
+B.top.03.usd.usd	2.1	number	$15,803,000	15803000.00	usd0	B.top.03.usd	recipients.tsv	recipients.tsv | destination_id=C00495028 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00495028"]}}
+B.top.03.usd	2.1	text	$15,803,000		template:2.row.usd				
+B.top.03.name.name	2.1	name	HMP	HMP	text	B.top.03.name			
+B.top.03.name	2.1	text	HMP		template:2.row.name				
+B.top.03.gloss.gloss	2.1	name	House Majority PAC	House Majority PAC	text	B.top.03.gloss	names_glossed.tsv	names_glossed.tsv | destination_id=C00495028;status=glossed | gloss_printed (first)	{"t": "names_glossed.tsv", "col": "gloss_printed", "agg": "first", "where": {"destination_id": ["C00495028"], "status": ["glossed"]}}
+B.top.03.gloss	2.1	text	(House Majority PAC)		template:2.row.gloss				
+B.top.03.meta.kind	2.1	name	Super PAC / Hybrid PAC		text	B.top.03.meta			
+B.top.03.meta.cycles	2.1	name	2017-2018 to 2025-2026		text	B.top.03.meta			
+B.top.03.meta	2.1	text	Super PAC / Hybrid PAC · 2017-2018 to 2025-2026		template:2.row.meta				
+B.top.04.id	2.1	name	C00669259	C00669259	text		recipients.tsv	recipients.tsv | destination_id=C00669259 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00669259"]}}
+B.top.04.rank	2.1	number	4.	4	int				
+B.top.04.usd.usd	2.1	number	$10,250,000	10250000.00	usd0	B.top.04.usd	recipients.tsv	recipients.tsv | destination_id=C00669259 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00669259"]}}
+B.top.04.usd	2.1	text	$10,250,000		template:2.row.usd				
+B.top.04.name.name	2.1	name	FF PAC	FF PAC	text	B.top.04.name			
+B.top.04.name	2.1	text	FF PAC		template:2.row.name				
+B.top.04.meta.kind	2.1	name	Hybrid PAC		text	B.top.04.meta			
+B.top.04.meta.cycles	2.1	name	2023-2024		text	B.top.04.meta			
+B.top.04.meta	2.1	text	Hybrid PAC · 2023-2024		template:2.row.meta				
+B.top.05.id	2.1	name	C00804856	C00804856	text		recipients.tsv	recipients.tsv | destination_id=C00804856 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00804856"]}}
+B.top.05.rank	2.1	number	5.	5	int				
+B.top.05.usd.usd	2.1	number	$9,490,000	9490000.00	usd0	B.top.05.usd	recipients.tsv	recipients.tsv | destination_id=C00804856 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00804856"]}}
+B.top.05.usd	2.1	text	$9,490,000		template:2.row.usd				
+B.top.05.name.name	2.1	name	Republican Accountability PAC	Republican Accountability PAC	text	B.top.05.name			
+B.top.05.name	2.1	text	Republican Accountability PAC		template:2.row.name				
+B.top.05.meta.kind	2.1	name	Super PAC		text	B.top.05.meta			
+B.top.05.meta.cycles	2.1	name	2021-2022, 2023-2024		text	B.top.05.meta			
+B.top.05.meta	2.1	text	Super PAC · 2021-2022, 2023-2024		template:2.row.meta				
+B.top.06.id	2.1	name	C00484642	C00484642	text		recipients.tsv	recipients.tsv | destination_id=C00484642 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00484642"]}}
+B.top.06.rank	2.1	number	6.	6	int				
+B.top.06.usd.usd	2.1	number	$8,550,000	8550000.00	usd0	B.top.06.usd	recipients.tsv	recipients.tsv | destination_id=C00484642 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00484642"]}}
+B.top.06.usd	2.1	text	$8,550,000		template:2.row.usd				
+B.top.06.name.name	2.1	name	SMP	SMP	text	B.top.06.name			
+B.top.06.name	2.1	text	SMP		template:2.row.name				
+B.top.06.meta.kind	2.1	name	Super PAC		text	B.top.06.meta			
+B.top.06.meta.cycles	2.1	name	2017-2018 to 2025-2026		text	B.top.06.meta			
+B.top.06.meta	2.1	text	Super PAC · 2017-2018 to 2025-2026		template:2.row.meta				
+B.top.07.id	2.1	name	C00915595	C00915595	text		recipients.tsv	recipients.tsv | destination_id=C00915595 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00915595"]}}
+B.top.07.rank	2.1	number	7.	7	int				
+B.top.07.usd.usd	2.1	number	$5,500,000	5500000.00	usd0	B.top.07.usd	recipients.tsv	recipients.tsv | destination_id=C00915595 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00915595"]}}
+B.top.07.usd	2.1	text	$5,500,000		template:2.row.usd				
+B.top.07.name.name	2.1	name	Government That Works PAC	Government That Works PAC	text	B.top.07.name			
+B.top.07.name	2.1	text	Government That Works PAC		template:2.row.name				
+B.top.07.meta.kind	2.1	name	Hybrid PAC		text	B.top.07.meta			
+B.top.07.meta.cycles	2.1	name	2025-2026		text	B.top.07.meta			
+B.top.07.meta	2.1	text	Hybrid PAC · 2025-2026		template:2.row.meta				
+B.top.08.id	2.1	name	C90019498	C90019498	text		recipients.tsv	recipients.tsv | destination_id=C90019498 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C90019498"]}}
+B.top.08.rank	2.1	number	8.	8	int				
+B.top.08.usd.usd	2.1	number	$4,514,212	4514212.00	usd0	B.top.08.usd	recipients.tsv	recipients.tsv | destination_id=C90019498 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C90019498"]}}
+B.top.08.usd	2.1	text	$4,514,212		template:2.row.usd				
+B.top.08.name.name	2.1	name	Hoffman's own independent spending	Hoffman's own independent spending	text	B.top.08.name			
+B.top.08.name	2.1	text	Hoffman's own independent spending		template:2.row.name				
+B.top.08.meta.kind	2.1	name	Own independent spending		text	B.top.08.meta			
+B.top.08.meta.cycles	2.1	name	2019-2020		text	B.top.08.meta			
+B.top.08.meta	2.1	text	Own independent spending · 2019-2020		template:2.row.meta				
+B.top.09.id	2.1	name	C00752691	C00752691	text		recipients.tsv	recipients.tsv | destination_id=C00752691 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00752691"]}}
+B.top.09.rank	2.1	number	9.	9	int				
+B.top.09.usd.usd	2.1	number	$4,228,000	4228000.00	usd0	B.top.09.usd	recipients.tsv	recipients.tsv | destination_id=C00752691 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00752691"]}}
+B.top.09.usd	2.1	text	$4,228,000		template:2.row.usd				
+B.top.09.name.name	2.1	name	One for All Committee	One for All Committee	text	B.top.09.name			
+B.top.09.name	2.1	text	One for All Committee		template:2.row.name				
+B.top.09.meta.kind	2.1	name	Super PAC		text	B.top.09.meta			
+B.top.09.meta.cycles	2.1	name	2019-2020, 2023-2024		text	B.top.09.meta			
+B.top.09.meta	2.1	text	Super PAC · 2019-2020, 2023-2024		template:2.row.meta				
+B.top.10.id	2.1	name	C00658476	C00658476	text		recipients.tsv	recipients.tsv | destination_id=C00658476 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00658476"]}}
+B.top.10.rank	2.1	number	10.	10	int				
+B.top.10.usd.usd	2.1	number	$3,141,207	3141207.62	usd0	B.top.10.usd	recipients.tsv	recipients.tsv | destination_id=C00658476 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00658476"]}}
+B.top.10.usd	2.1	text	$3,141,207		template:2.row.usd				
+B.top.10.name.name	2.1	name	Democratic Grassroots Victory Fund	Democratic Grassroots Victory Fund	text	B.top.10.name			
+B.top.10.name	2.1	text	Democratic Grassroots Victory Fund		template:2.row.name				
+B.top.10.meta.kind	2.1	name	Joint fundraising committee		text	B.top.10.meta			
+B.top.10.meta.cycles	2.1	name	2019-2020, 2021-2022		text	B.top.10.meta			
+B.top.10.meta	2.1	text	Joint fundraising committee · 2019-2020, 2021-2022		template:2.row.meta				
+2.1.foot.short	2.1	text	Counted the same way by two independent counts of the public filings (FEC, IRS Form 8872, state agencies); lines they read differently are left out until ruled.		template:foot.short				
+2.2.kicker	2.2	text	REID HOFFMAN'S POLITICAL GIVING, BY RECIPIENT		template:2.kicker				
+2.2.page.page	2.2	number	2	2	int	2.2.page			
+2.2.page.pages	2.2	number	2	2	int	2.2.page			
+2.2.page	2.2	text	2 / 2		template:2.page				
+2.2.title1.n_top	2.2	number	21	21	int	2.2.title1			
+2.2.title1.top_m	2.2	number	$121.2 million	121248852.62	usd_m	2.2.title1	recipients.tsv	recipients.tsv | destination_id=WI:300054|C00918268|C00495028|C00669259|C00804856|C00484642|C00915595|C90019498|C00752691|C00658476|PA:20160016|C00492140|C00857177|C00804823|C00786830|C00744946|EIN823276502|C00042366|EIN521304889|C00850040|C00701888 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["WI:300054", "C00918268", "C00495028", "C00669259", "C00804856", "C00484642", "C00915595", "C90019498", "C00752691", "C00658476", "PA:20160016", "C00492140", "C00857177", "C00804823", "C00786830", "C00744946", "EIN823276502", "C00042366", "EIN521304889", "C00850040", "C00701888"]}}
+2.2.title1	2.2	text	His 21 largest recipients took at least $121.2 million.		template:2.title1				
+2.2.sub.lo	2.2	number	11	11	int	2.2.sub			
+2.2.sub.hi	2.2	number	20	20	int	2.2.sub			
+2.2.sub	2.2	text	Ranks 11 to 20. Each recipient's gifts summed over every cycle; bars on one scale across both cards. Every figure is a floor.		template:2.sub				
+2.2.sub.tie.n_tie	2.2	number	2	2	int	2.2.sub.tie			
+2.2.sub.tie.rank	2.2	number	20	20	int	2.2.sub.tie			
+2.2.sub.tie	2.2	text	2 recipients tie at rank 20; each is shown.		template:2.sub.tie				
+2.2.legend.blue	2.2	text	Democrats and Democratic-aligned committees		template:colour.blue				
+2.2.legend.red	2.2	text	Republicans and Republican-aligned committees		template:colour.red				
+2.2.legend.grey	2.2	text	no party side		template:colour.grey				
+B.top.11.id	2.2	name	PA:20160016	PA:20160016	text		recipients.tsv	recipients.tsv | destination_id=PA:20160016 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["PA:20160016"]}}
+B.top.11.rank	2.2	number	11.	11	int				
+B.top.11.usd.usd	2.2	number	$2,150,000	2150000.00	usd0	B.top.11.usd	recipients.tsv	recipients.tsv | destination_id=PA:20160016 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["PA:20160016"]}}
+B.top.11.usd	2.2	text	$2,150,000		template:2.row.usd				
+B.top.11.name.name	2.2	name	Shapiro for Pennsylvania	Shapiro for Pennsylvania	text	B.top.11.name			
+B.top.11.name	2.2	text	Shapiro for Pennsylvania		template:2.row.name				
+B.top.11.meta.kind	2.2	name	State committee (PA)		text	B.top.11.meta			
+B.top.11.meta.cycles	2.2	name	2021-2022 to 2025-2026		text	B.top.11.meta			
+B.top.11.meta	2.2	text	State committee (PA) · 2021-2022 to 2025-2026		template:2.row.meta				
+B.top.12.id	2.2	name	C00492140	C00492140	text		recipients.tsv	recipients.tsv | destination_id=C00492140 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00492140"]}}
+B.top.12.rank	2.2	number	12.	12	int				
+B.top.12.usd.usd	2.2	number	$2,000,000	2000000.00	usd0	B.top.12.usd	recipients.tsv	recipients.tsv | destination_id=C00492140 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00492140"]}}
+B.top.12.usd	2.2	text	$2,000,000		template:2.row.usd				
+B.top.12.name.name	2.2	name	AB PAC	AB PAC	text	B.top.12.name			
+B.top.12.name	2.2	text	AB PAC		template:2.row.name				
+B.top.12.meta.kind	2.2	name	Super PAC / Hybrid PAC		text	B.top.12.meta			
+B.top.12.meta.cycles	2.2	name	2019-2020, 2023-2024		text	B.top.12.meta			
+B.top.12.meta	2.2	text	Super PAC / Hybrid PAC · 2019-2020, 2023-2024		template:2.row.meta				
+B.top.13.id	2.2	name	C00857177	C00857177	text		recipients.tsv	recipients.tsv | destination_id=C00857177 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00857177"]}}
+B.top.13.rank	2.2	number	12.	12	int				
+B.top.13.usd.usd	2.2	number	$2,000,000	2000000.00	usd0	B.top.13.usd	recipients.tsv	recipients.tsv | destination_id=C00857177 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00857177"]}}
+B.top.13.usd	2.2	text	$2,000,000		template:2.row.usd				
+B.top.13.name.name	2.2	name	Granite for America	Granite for America	text	B.top.13.name			
+B.top.13.name	2.2	text	Granite for America		template:2.row.name				
+B.top.13.meta.kind	2.2	name	Super PAC		text	B.top.13.meta			
+B.top.13.meta.cycles	2.2	name	2023-2024		text	B.top.13.meta			
+B.top.13.meta	2.2	text	Super PAC · 2023-2024		template:2.row.meta				
+B.top.14.id	2.2	name	C00804823	C00804823	text		recipients.tsv	recipients.tsv | destination_id=C00804823 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00804823"]}}
+B.top.14.rank	2.2	number	14.	14	int				
+B.top.14.usd.usd	2.2	number	$1,880,000	1880000.00	usd0	B.top.14.usd	recipients.tsv	recipients.tsv | destination_id=C00804823 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00804823"]}}
+B.top.14.usd	2.2	text	$1,880,000		template:2.row.usd				
+B.top.14.name.name	2.2	name	Mainstream Democrats PAC	Mainstream Democrats PAC	text	B.top.14.name			
+B.top.14.name	2.2	text	Mainstream Democrats PAC		template:2.row.name				
+B.top.14.meta.kind	2.2	name	Super PAC		text	B.top.14.meta			
+B.top.14.meta.cycles	2.2	name	2021-2022, 2023-2024		text	B.top.14.meta			
+B.top.14.meta	2.2	text	Super PAC · 2021-2022, 2023-2024		template:2.row.meta				
+B.top.15.id	2.2	name	C00786830	C00786830	text		recipients.tsv	recipients.tsv | destination_id=C00786830 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00786830"]}}
+B.top.15.rank	2.2	number	15.	15	int				
+B.top.15.usd.usd	2.2	number	$1,781,000	1781000.00	usd0	B.top.15.usd	recipients.tsv	recipients.tsv | destination_id=C00786830 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00786830"]}}
+B.top.15.usd	2.2	text	$1,781,000		template:2.row.usd				
+B.top.15.name.name	2.2	name	Welcomepac	Welcomepac	text	B.top.15.name			
+B.top.15.name	2.2	text	Welcomepac		template:2.row.name				
+B.top.15.meta.kind	2.2	name	Hybrid PAC		text	B.top.15.meta			
+B.top.15.meta.cycles	2.2	name	2021-2022, 2023-2024		text	B.top.15.meta			
+B.top.15.meta	2.2	text	Hybrid PAC · 2021-2022, 2023-2024		template:2.row.meta				
+B.top.16.id	2.2	name	C00744946	C00744946	text		recipients.tsv	recipients.tsv | destination_id=C00744946 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00744946"]}}
+B.top.16.rank	2.2	number	16.	16	int				
+B.top.16.usd.usd	2.2	number	$1,685,400	1685400.00	usd0	B.top.16.usd	recipients.tsv	recipients.tsv | destination_id=C00744946 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00744946"]}}
+B.top.16.usd	2.2	text	$1,685,400		template:2.row.usd				
+B.top.16.name.name	2.2	name	Harris Victory Fund	Harris Victory Fund	text	B.top.16.name			
+B.top.16.name	2.2	text	Harris Victory Fund		template:2.row.name				
+B.top.16.meta.kind	2.2	name	Joint fundraising committee		text	B.top.16.meta			
+B.top.16.meta.cycles	2.2	name	2019-2020, 2023-2024		text	B.top.16.meta			
+B.top.16.meta	2.2	text	Joint fundraising committee · 2019-2020, 2023-2024		template:2.row.meta				
+B.top.17.id	2.2	name	EIN823276502	EIN823276502	text		recipients.tsv	recipients.tsv | destination_id=EIN823276502 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["EIN823276502"]}}
+B.top.17.rank	2.2	number	17.	17	int				
+B.top.17.usd.usd	2.2	number	$1,675,000	1675000.00	usd0	B.top.17.usd	recipients.tsv	recipients.tsv | destination_id=EIN823276502 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["EIN823276502"]}}
+B.top.17.usd	2.2	text	$1,675,000		template:2.row.usd				
+B.top.17.name.name	2.2	name	The Arena 527	The Arena 527	text	B.top.17.name			
+B.top.17.name	2.2	text	The Arena 527		template:2.row.name				
+B.top.17.meta.kind	2.2	name	IRS 527 organization		text	B.top.17.meta			
+B.top.17.meta.cycles	2.2	name	2017-2018 to 2023-2024		text	B.top.17.meta			
+B.top.17.meta	2.2	text	IRS 527 organization · 2017-2018 to 2023-2024		template:2.row.meta				
+B.top.18.id	2.2	name	C00042366	C00042366	text		recipients.tsv	recipients.tsv | destination_id=C00042366 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00042366"]}}
+B.top.18.rank	2.2	number	18.	18	int				
+B.top.18.usd.usd	2.2	number	$1,647,700	1647700.00	usd0	B.top.18.usd	recipients.tsv	recipients.tsv | destination_id=C00042366 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00042366"]}}
+B.top.18.usd	2.2	text	$1,647,700		template:2.row.usd				
+B.top.18.name.name	2.2	name	DSCC	DSCC	text	B.top.18.name			
+B.top.18.name	2.2	text	DSCC		template:2.row.name				
+B.top.18.meta.kind	2.2	name	Party committee		text	B.top.18.meta			
+B.top.18.meta.cycles	2.2	name	2019-2020 to 2025-2026		text	B.top.18.meta			
+B.top.18.meta	2.2	text	Party committee · 2019-2020 to 2025-2026		template:2.row.meta				
+B.top.19.id	2.2	name	EIN521304889	EIN521304889	text		recipients.tsv	recipients.tsv | destination_id=EIN521304889 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["EIN521304889"]}}
+B.top.19.rank	2.2	number	19.	19	int				
+B.top.19.usd.usd	2.2	number	$1,543,333	1543333.00	usd0	B.top.19.usd	recipients.tsv	recipients.tsv | destination_id=EIN521304889 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["EIN521304889"]}}
+B.top.19.usd	2.2	text	$1,543,333		template:2.row.usd				
+B.top.19.name.name	2.2	name	Democratic Governors Association	Democratic Governors Association	text	B.top.19.name			
+B.top.19.name	2.2	text	Democratic Governors Association		template:2.row.name				
+B.top.19.meta.kind	2.2	name	IRS 527 organization		text	B.top.19.meta			
+B.top.19.meta.cycles	2.2	name	2017-2018 to 2025-2026		text	B.top.19.meta			
+B.top.19.meta	2.2	text	IRS 527 organization · 2017-2018 to 2025-2026		template:2.row.meta				
+B.top.20.id	2.2	name	C00850040	C00850040	text		recipients.tsv	recipients.tsv | destination_id=C00850040 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00850040"]}}
+B.top.20.rank	2.2	number	20.	20	int				
+B.top.20.usd.usd	2.2	number	$1,500,000	1500000.00	usd0	B.top.20.usd	recipients.tsv	recipients.tsv | destination_id=C00850040 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00850040"]}}
+B.top.20.usd	2.2	text	$1,500,000		template:2.row.usd				
+B.top.20.name.name	2.2	name	Free and Fair PAC, Inc.	Free and Fair PAC, Inc.	text	B.top.20.name			
+B.top.20.name	2.2	text	Free and Fair PAC, Inc.		template:2.row.name				
+B.top.20.meta.kind	2.2	name	Super PAC		text	B.top.20.meta			
+B.top.20.meta.cycles	2.2	name	2023-2024		text	B.top.20.meta			
+B.top.20.meta	2.2	text	Super PAC · 2023-2024		template:2.row.meta				
+B.top.21.id	2.2	name	C00701888	C00701888	text		recipients.tsv	recipients.tsv | destination_id=C00701888 | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00701888"]}}
+B.top.21.rank	2.2	number	20.	20	int				
+B.top.21.usd.usd	2.2	number	$1,500,000	1500000.00	usd0	B.top.21.usd	recipients.tsv	recipients.tsv | destination_id=C00701888 | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00701888"]}}
+B.top.21.usd	2.2	text	$1,500,000		template:2.row.usd				
+B.top.21.name.name	2.2	name	Unite the Country	Unite the Country	text	B.top.21.name			
+B.top.21.name	2.2	text	Unite the Country		template:2.row.name				
+B.top.21.meta.kind	2.2	name	Super PAC		text	B.top.21.meta			
+B.top.21.meta.cycles	2.2	name	2019-2020		text	B.top.21.meta			
+B.top.21.meta	2.2	text	Super PAC · 2019-2020		template:2.row.meta				
+2.2.foot.short	2.2	text	Counted the same way by two independent counts of the public filings (FEC, IRS Form 8872, state agencies); lines they read differently are left out until ruled.		template:foot.short				
+3.kicker	3	text	REID HOFFMAN'S POLITICAL GIVING, REPUBLICAN SIDE		template:3.kicker				
+3.title1.n_red	3	number	14	14	int	3.title1	recipients.tsv	recipients.tsv | colour=red | destination_id (count_distinct)	{"t": "recipients.tsv", "col": "destination_id", "agg": "count_distinct", "where": {"colour": ["red"]}}
+3.title1.red_usd	3	number	$970,304	970304.41	usd0	3.title1	recipients.tsv	recipients.tsv | colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"colour": ["red"]}}
+3.title1	3	text	14 Republican-side recipients took at least $970,304.		template:3.title1				
+3.sub	3	text	Every one of them, largest first, with the dates of the gifts.		template:3.sub				
+B.red.01.id	3	name	C00523589	C00523589	text		recipients.tsv	recipients.tsv | destination_id=C00523589;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00523589"], "colour": ["red"]}}
+B.red.01.usd.usd	3	number	$500,000	500000.00	usd0	B.red.01.usd	recipients.tsv	recipients.tsv | destination_id=C00523589;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00523589"], "colour": ["red"]}}
+B.red.01.usd	3	text	$500,000		template:3.row.usd				
+B.red.01.name.name	3	name	American Unity PAC Inc	American Unity PAC Inc	text	B.red.01.name			
+B.red.01.name	3	text	American Unity PAC Inc		template:3.row.name				
+B.red.01.date_lo	3	number	2022-01-25	2022-01-25	date		lines.tsv	lines.tsv | destination_id=C00523589;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00523589"], "colour": ["red"]}}
+B.red.01.date_hi	3	number	2022-01-25	2022-01-25	date		lines.tsv	lines.tsv | destination_id=C00523589;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00523589"], "colour": ["red"]}}
+B.red.01.meta.kind	3	name	Super PAC		text	B.red.01.meta			
+B.red.01.meta.dates	3	name	Jan. 25, 2022		text	B.red.01.meta			
+B.red.01.meta	3	text	Super PAC · Jan. 25, 2022		template:3.row.meta				
+B.red.02.id	3	name	C00828061	C00828061	text		recipients.tsv	recipients.tsv | destination_id=C00828061;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00828061"], "colour": ["red"]}}
+B.red.02.usd.usd	3	number	$250,000	250000.00	usd0	B.red.02.usd	recipients.tsv	recipients.tsv | destination_id=C00828061;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00828061"], "colour": ["red"]}}
+B.red.02.usd	3	text	$250,000		template:3.row.usd				
+B.red.02.name.name	3	name	SFA Fund, Inc	SFA Fund, Inc	text	B.red.02.name			
+B.red.02.name	3	text	SFA Fund, Inc		template:3.row.name				
+B.red.02.date_lo	3	number	2023-11-15	2023-11-15	date		lines.tsv	lines.tsv | destination_id=C00828061;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00828061"], "colour": ["red"]}}
+B.red.02.date_hi	3	number	2023-11-15	2023-11-15	date		lines.tsv	lines.tsv | destination_id=C00828061;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00828061"], "colour": ["red"]}}
+B.red.02.meta.kind	3	name	Hybrid PAC		text	B.red.02.meta			
+B.red.02.meta.dates	3	name	Nov. 15, 2023		text	B.red.02.meta			
+B.red.02.meta	3	text	Hybrid PAC · Nov. 15, 2023		template:3.row.meta				
+B.red.03.id	3	name	C00868935	C00868935	text		recipients.tsv	recipients.tsv | destination_id=C00868935;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00868935"], "colour": ["red"]}}
+B.red.03.usd.usd	3	number	$150,000	150000.00	usd0	B.red.03.usd	recipients.tsv	recipients.tsv | destination_id=C00868935;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00868935"], "colour": ["red"]}}
+B.red.03.usd	3	text	$150,000		template:3.row.usd				
+B.red.03.name.name	3	name	Buckeyes for Values	Buckeyes for Values	text	B.red.03.name			
+B.red.03.name	3	text	Buckeyes for Values		template:3.row.name				
+B.red.03.date_lo	3	number	2024-03-04	2024-03-04	date		lines.tsv	lines.tsv | destination_id=C00868935;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00868935"], "colour": ["red"]}}
+B.red.03.date_hi	3	number	2024-03-04	2024-03-04	date		lines.tsv	lines.tsv | destination_id=C00868935;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00868935"], "colour": ["red"]}}
+B.red.03.meta.kind	3	name	Super PAC		text	B.red.03.meta			
+B.red.03.meta.dates	3	name	March 4, 2024		text	B.red.03.meta			
+B.red.03.meta	3	text	Super PAC · March 4, 2024		template:3.row.meta				
+B.red.04.id	3	name	C00549782	C00549782	text		recipients.tsv	recipients.tsv | destination_id=C00549782;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00549782"], "colour": ["red"]}}
+B.red.04.usd.usd	3	number	$20,000	20000.00	usd0	B.red.04.usd	recipients.tsv	recipients.tsv | destination_id=C00549782;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00549782"], "colour": ["red"]}}
+B.red.04.usd	3	text	$20,000		template:3.row.usd				
+B.red.04.name.name	3	name	Massachusetts Victory Committee	Massachusetts Victory Committee	text	B.red.04.name			
+B.red.04.name	3	text	Massachusetts Victory Committee		template:3.row.name				
+B.red.04.date_lo	3	number	2018-09-19	2018-09-19	date		lines.tsv	lines.tsv | destination_id=C00549782;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00549782"], "colour": ["red"]}}
+B.red.04.date_hi	3	number	2018-09-19	2018-09-19	date		lines.tsv	lines.tsv | destination_id=C00549782;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00549782"], "colour": ["red"]}}
+B.red.04.meta.kind	3	name	Joint fundraising committee		text	B.red.04.meta			
+B.red.04.meta.dates	3	name	Sept. 19, 2018		text	B.red.04.meta			
+B.red.04.meta	3	text	Joint fundraising committee · Sept. 19, 2018		template:3.row.meta				
+B.red.05.id	3	name	OH:12883	OH:12883	text		recipients.tsv	recipients.tsv | destination_id=OH:12883;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["OH:12883"], "colour": ["red"]}}
+B.red.05.usd.usd	3	number	$13,704	13704.41	usd0	B.red.05.usd	recipients.tsv	recipients.tsv | destination_id=OH:12883;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["OH:12883"], "colour": ["red"]}}
+B.red.05.usd	3	text	$13,704		template:3.row.usd				
+B.red.05.name.name	3	name	Larose for Ohio	Larose for Ohio	text	B.red.05.name			
+B.red.05.name	3	text	Larose for Ohio		template:3.row.name				
+B.red.05.date_lo	3	number	2022-02-24	2022-02-24	date		lines.tsv	lines.tsv | destination_id=OH:12883;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["OH:12883"], "colour": ["red"]}}
+B.red.05.date_hi	3	number	2022-02-24	2022-02-24	date		lines.tsv	lines.tsv | destination_id=OH:12883;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["OH:12883"], "colour": ["red"]}}
+B.red.05.meta.kind	3	name	State committee (OH)		text	B.red.05.meta			
+B.red.05.meta.dates	3	name	Feb. 24, 2022		text	B.red.05.meta			
+B.red.05.meta	3	text	State committee (OH) · Feb. 24, 2022		template:3.row.meta				
+B.red.06.id	3	name	C00042622	C00042622	text		recipients.tsv	recipients.tsv | destination_id=C00042622;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00042622"], "colour": ["red"]}}
+B.red.06.usd.usd	3	number	$10,000	10000.00	usd0	B.red.06.usd	recipients.tsv	recipients.tsv | destination_id=C00042622;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00042622"], "colour": ["red"]}}
+B.red.06.usd	3	text	$10,000		template:3.row.usd				
+B.red.06.name.name	3	name	Massachusetts Republican Party	Massachusetts Republican Party	text	B.red.06.name			
+B.red.06.name	3	text	Massachusetts Republican Party		template:3.row.name				
+B.red.06.date_lo	3	number	2017-07-31	2017-07-31	date		lines.tsv	lines.tsv | destination_id=C00042622;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00042622"], "colour": ["red"]}}
+B.red.06.date_hi	3	number	2017-07-31	2017-07-31	date		lines.tsv	lines.tsv | destination_id=C00042622;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00042622"], "colour": ["red"]}}
+B.red.06.meta.kind	3	name	Party committee		text	B.red.06.meta			
+B.red.06.meta.dates	3	name	July 31, 2017		text	B.red.06.meta			
+B.red.06.meta	3	text	Party committee · July 31, 2017		template:3.row.meta				
+B.red.07.id	3	name	C00384529	C00384529	text		recipients.tsv	recipients.tsv | destination_id=C00384529;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00384529"], "colour": ["red"]}}
+B.red.07.usd.usd	3	number	$5,800	5800.00	usd0	B.red.07.usd	recipients.tsv	recipients.tsv | destination_id=C00384529;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00384529"], "colour": ["red"]}}
+B.red.07.usd	3	text	$5,800		template:3.row.usd				
+B.red.07.name.name	3	name	Lisa Murkowski for US Senate	Lisa Murkowski for US Senate	text	B.red.07.name			
+B.red.07.name	3	text	Lisa Murkowski for US Senate		template:3.row.name				
+B.red.07.date_lo	3	number	2022-06-01	2022-06-01	date		lines.tsv	lines.tsv | destination_id=C00384529;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00384529"], "colour": ["red"]}}
+B.red.07.date_hi	3	number	2022-06-01	2022-06-01	date		lines.tsv	lines.tsv | destination_id=C00384529;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00384529"], "colour": ["red"]}}
+B.red.07.meta.kind	3	name	Candidate		text	B.red.07.meta			
+B.red.07.meta.dates	3	name	June 1, 2022		text	B.red.07.meta			
+B.red.07.meta	3	text	Candidate · June 1, 2022		template:3.row.meta				
+B.red.08.id	3	name	MA:11035	MA:11035	text		recipients.tsv	recipients.tsv | destination_id=MA:11035;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["MA:11035"], "colour": ["red"]}}
+B.red.08.usd.usd	3	number	$5,000	5000.00	usd0	B.red.08.usd	recipients.tsv	recipients.tsv | destination_id=MA:11035;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["MA:11035"], "colour": ["red"]}}
+B.red.08.usd	3	text	$5,000		template:3.row.usd				
+B.red.08.name.name	3	name	Republican State Committee	Republican State Committee	text	B.red.08.name			
+B.red.08.name	3	text	Republican State Committee		template:3.row.name				
+B.red.08.date_lo	3	number	2017-07-31	2017-07-31	date		lines.tsv	lines.tsv | destination_id=MA:11035;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["MA:11035"], "colour": ["red"]}}
+B.red.08.date_hi	3	number	2017-07-31	2017-07-31	date		lines.tsv	lines.tsv | destination_id=MA:11035;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["MA:11035"], "colour": ["red"]}}
+B.red.08.meta.kind	3	name	State committee (MA)		text	B.red.08.meta			
+B.red.08.meta.dates	3	name	July 31, 2017		text	B.red.08.meta			
+B.red.08.meta	3	text	State committee (MA) · July 31, 2017		template:3.row.meta				
+B.red.09.id	3	name	NJ:327298	NJ:327298	text		recipients.tsv	recipients.tsv | destination_id=NJ:327298;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["NJ:327298"], "colour": ["red"]}}
+B.red.09.usd.usd	3	number	$3,800	3800.00	usd0	B.red.09.usd	recipients.tsv	recipients.tsv | destination_id=NJ:327298;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["NJ:327298"], "colour": ["red"]}}
+B.red.09.usd	3	text	$3,800		template:3.row.usd				
+B.red.09.name.name	3	name	Christie, Chris	Christie, Chris	text	B.red.09.name			
+B.red.09.name	3	text	Christie, Chris		template:3.row.name				
+B.red.09.date_lo	3	number	2013-02-13	2013-02-13	date		lines.tsv	lines.tsv | destination_id=NJ:327298;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["NJ:327298"], "colour": ["red"]}}
+B.red.09.date_hi	3	number	2013-02-13	2013-02-13	date		lines.tsv	lines.tsv | destination_id=NJ:327298;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["NJ:327298"], "colour": ["red"]}}
+B.red.09.meta.kind	3	name	State committee (NJ)		text	B.red.09.meta			
+B.red.09.meta.dates	3	name	Feb. 13, 2013		text	B.red.09.meta			
+B.red.09.meta	3	text	State committee (NJ) · Feb. 13, 2013		template:3.row.meta				
+B.red.10.id	3	name	C00607556	C00607556	text		recipients.tsv	recipients.tsv | destination_id=C00607556;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00607556"], "colour": ["red"]}}
+B.red.10.usd.usd	3	number	$2,900	2900.00	usd0	B.red.10.usd	recipients.tsv	recipients.tsv | destination_id=C00607556;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00607556"], "colour": ["red"]}}
+B.red.10.usd	3	text	$2,900		template:3.row.usd				
+B.red.10.name.name	3	name	The Great Task	The Great Task	text	B.red.10.name			
+B.red.10.name	3	text	The Great Task		template:3.row.name				
+B.red.10.date_lo	3	number	2022-02-24	2022-02-24	date		lines.tsv	lines.tsv | destination_id=C00607556;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00607556"], "colour": ["red"]}}
+B.red.10.date_hi	3	number	2022-02-24	2022-02-24	date		lines.tsv	lines.tsv | destination_id=C00607556;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00607556"], "colour": ["red"]}}
+B.red.10.meta.kind	3	name	Leadership PAC		text	B.red.10.meta			
+B.red.10.meta.dates	3	name	Feb. 24, 2022		text	B.red.10.meta			
+B.red.10.meta	3	text	Leadership PAC · Feb. 24, 2022		template:3.row.meta				
+B.red.11.id	3	name	C00473827	C00473827	text		recipients.tsv	recipients.tsv | destination_id=C00473827;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00473827"], "colour": ["red"]}}
+B.red.11.usd.usd	3	number	$2,700	2700.00	usd0	B.red.11.usd	recipients.tsv	recipients.tsv | destination_id=C00473827;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00473827"], "colour": ["red"]}}
+B.red.11.usd	3	text	$2,700		template:3.row.usd				
+B.red.11.name.name	3	name	Friends of Mike Lee Inc	Friends of Mike Lee Inc	text	B.red.11.name			
+B.red.11.name	3	text	Friends of Mike Lee Inc		template:3.row.name				
+B.red.11.date_lo	3	number	2017-10-25	2017-10-25	date		lines.tsv	lines.tsv | destination_id=C00473827;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00473827"], "colour": ["red"]}}
+B.red.11.date_hi	3	number	2017-10-25	2017-10-25	date		lines.tsv	lines.tsv | destination_id=C00473827;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00473827"], "colour": ["red"]}}
+B.red.11.meta.kind	3	name	Candidate		text	B.red.11.meta			
+B.red.11.meta.dates	3	name	Oct. 25, 2017		text	B.red.11.meta			
+B.red.11.meta	3	text	Candidate · Oct. 25, 2017		template:3.row.meta				
+B.red.12.id	3	name	C00540302	C00540302	text		recipients.tsv	recipients.tsv | destination_id=C00540302;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00540302"], "colour": ["red"]}}
+B.red.12.usd.usd	3	number	$2,700	2700.00	usd0	B.red.12.usd	recipients.tsv	recipients.tsv | destination_id=C00540302;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00540302"], "colour": ["red"]}}
+B.red.12.usd	3	text	$2,700		template:3.row.usd				
+B.red.12.name.name	3	name	Tim Scott for Senate	Tim Scott for Senate	text	B.red.12.name			
+B.red.12.name	3	text	Tim Scott for Senate		template:3.row.name				
+B.red.12.date_lo	3	number	2017-11-08	2017-11-08	date		lines.tsv	lines.tsv | destination_id=C00540302;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00540302"], "colour": ["red"]}}
+B.red.12.date_hi	3	number	2017-11-08	2017-11-08	date		lines.tsv	lines.tsv | destination_id=C00540302;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00540302"], "colour": ["red"]}}
+B.red.12.meta.kind	3	name	Candidate		text	B.red.12.meta			
+B.red.12.meta.dates	3	name	Nov. 8, 2017		text	B.red.12.meta			
+B.red.12.meta	3	text	Candidate · Nov. 8, 2017		template:3.row.meta				
+B.red.13.id	3	name	C00443218	C00443218	text		recipients.tsv	recipients.tsv | destination_id=C00443218;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["C00443218"], "colour": ["red"]}}
+B.red.13.usd.usd	3	number	$2,700	2700.00	usd0	B.red.13.usd	recipients.tsv	recipients.tsv | destination_id=C00443218;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["C00443218"], "colour": ["red"]}}
+B.red.13.usd	3	text	$2,700		template:3.row.usd				
+B.red.13.name.name	3	name	Wicker for Senate	Wicker for Senate	text	B.red.13.name			
+B.red.13.name	3	text	Wicker for Senate		template:3.row.name				
+B.red.13.date_lo	3	number	2017-06-30	2017-06-30	date		lines.tsv	lines.tsv | destination_id=C00443218;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["C00443218"], "colour": ["red"]}}
+B.red.13.date_hi	3	number	2017-06-30	2017-06-30	date		lines.tsv	lines.tsv | destination_id=C00443218;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["C00443218"], "colour": ["red"]}}
+B.red.13.meta.kind	3	name	Candidate		text	B.red.13.meta			
+B.red.13.meta.dates	3	name	June 30, 2017		text	B.red.13.meta			
+B.red.13.meta	3	text	Candidate · June 30, 2017		template:3.row.meta				
+B.red.14.id	3	name	MA:14955	MA:14955	text		recipients.tsv	recipients.tsv | destination_id=MA:14955;colour=red | destination_id (first)	{"t": "recipients.tsv", "col": "destination_id", "agg": "first", "where": {"destination_id": ["MA:14955"], "colour": ["red"]}}
+B.red.14.usd.usd	3	number	$1,000	1000.00	usd0	B.red.14.usd	recipients.tsv	recipients.tsv | destination_id=MA:14955;colour=red | dollars (sum)	{"t": "recipients.tsv", "col": "dollars", "agg": "sum", "where": {"destination_id": ["MA:14955"], "colour": ["red"]}}
+B.red.14.usd	3	text	$1,000		template:3.row.usd				
+B.red.14.name.name	3	name	Baker Committee	Baker Committee	text	B.red.14.name			
+B.red.14.name	3	text	Baker Committee		template:3.row.name				
+B.red.14.date_lo	3	number	2017-07-31	2017-07-31	date		lines.tsv	lines.tsv | destination_id=MA:14955;colour=red | date (min)	{"t": "lines.tsv", "col": "date", "agg": "min", "where": {"destination_id": ["MA:14955"], "colour": ["red"]}}
+B.red.14.date_hi	3	number	2017-07-31	2017-07-31	date		lines.tsv	lines.tsv | destination_id=MA:14955;colour=red | date (max)	{"t": "lines.tsv", "col": "date", "agg": "max", "where": {"destination_id": ["MA:14955"], "colour": ["red"]}}
+B.red.14.meta.kind	3	name	State committee (MA)		text	B.red.14.meta			
+B.red.14.meta.dates	3	name	July 31, 2017		text	B.red.14.meta			
+B.red.14.meta	3	text	State committee (MA) · July 31, 2017		template:3.row.meta				
+3.foot.short	3	text	Counted the same way by two independent counts of the public filings (FEC, IRS Form 8872, state agencies); lines they read differently are left out until ruled.		template:foot.short				

@@ -1,0 +1,6 @@
+destination_id	name_as_filed	status	gloss_as_filed	gloss_printed	source_table	source_rows	read_utc
+C00042366	DSCC	not_glossed			lake.fec_committee_master_2020 lake.fec_committee_master_2022 lake.fec_committee_master_2024 lake.fec_committee_master_2026 lake.fec_cm_split	cmte_id C00042366: names found ['DSCC']	2026-12-19T02:59Z
+C00484642	SMP	not_glossed			lake.fec_committee_master_2020 lake.fec_committee_master_2022 lake.fec_committee_master_2024 lake.fec_committee_master_2026 lake.fec_cm_split	cmte_id C00484642: names found ['SMP']	2026-12-19T02:59Z
+C00492140	AB PAC	not_glossed			lake.fec_committee_master_2020 lake.fec_committee_master_2022 lake.fec_committee_master_2024 lake.fec_committee_master_2026 lake.fec_cm_split	cmte_id C00492140: names found ['AB PAC']	2026-12-19T02:59Z
+C00495028	HMP	glossed	HOUSE MAJORITY PAC	House Majority PAC	lake.fec_cm_split and lake.fec_committee_master_2020 and lake.fec_committee_master_2022	cmte_id C00495028, cmte_nm HOUSE MAJORITY PAC (and cmte_nm HMP in fec_cm_split, fec_committee_master_2024, fec_committee_master_2026)	2026-12-19T02:59Z
+C00669259	FF PAC	not_glossed			lake.fec_committee_master_2020 lake.fec_committee_master_2022 lake.fec_committee_master_2024 lake.fec_committee_master_2026 lake.fec_cm_split	cmte_id C00669259: names found ['FF PAC']	2026-12-19T02:59Z

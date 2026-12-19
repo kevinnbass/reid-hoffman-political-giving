@@ -1,0 +1,64 @@
+category	row	row_name	federal	kind_one	member_words	rest_name
+own_spending	own_spending	Hoffman's own independent spending	1	Own independent spending		the rest of Hoffman's own spending
+candidates	candidates	Candidates	1	Candidate		all other candidates
+party	party	Party committees	1	Party committee		all other party committees
+joint	joint	Joint fundraising committees	1	Joint fundraising committee		all other joint fundraising committees
+pacs	pacs	PACs	1	PAC		all other PACs
+hybrid_pacs	hybrid_pacs	Hybrid PACs	1	Hybrid PAC		all other hybrid PACs
+super_pacs	super_pacs	Super PACs	1	Super PAC		all other super PACs
+conduit_self	other_federal	Other federal	1	ActBlue or WinRed itself	gifts to ActBlue or WinRed itself	all other federal recipients
+other_federal	other_federal	Other federal	1	Other federal committee	other federal committees	all other federal recipients
+not_in_master	other_federal	Other federal	1	Committee in no FEC list	committees in no FEC list of the cycle	all other federal recipients
+not_mapped	other_federal	Other federal	1	Recipient not named by the conduit	gifts through a conduit whose recipient is not named	all other federal recipients
+irs_527	irs_527	IRS 527 organizations	0	IRS 527 organization		all other IRS 527 organizations
+state_AL	states	State committees and candidates	0	State committee (AL)		other state committees
+state_AK	states	State committees and candidates	0	State committee (AK)		other state committees
+state_AZ	states	State committees and candidates	0	State committee (AZ)		other state committees
+state_AR	states	State committees and candidates	0	State committee (AR)		other state committees
+state_CA	states	State committees and candidates	0	State committee (CA)		other state committees
+state_CO	states	State committees and candidates	0	State committee (CO)		other state committees
+state_CT	states	State committees and candidates	0	State committee (CT)		other state committees
+state_DE	states	State committees and candidates	0	State committee (DE)		other state committees
+state_FL	states	State committees and candidates	0	State committee (FL)		other state committees
+state_GA	states	State committees and candidates	0	State committee (GA)		other state committees
+state_HI	states	State committees and candidates	0	State committee (HI)		other state committees
+state_ID	states	State committees and candidates	0	State committee (ID)		other state committees
+state_IL	states	State committees and candidates	0	State committee (IL)		other state committees
+state_IN	states	State committees and candidates	0	State committee (IN)		other state committees
+state_IA	states	State committees and candidates	0	State committee (IA)		other state committees
+state_KS	states	State committees and candidates	0	State committee (KS)		other state committees
+state_KY	states	State committees and candidates	0	State committee (KY)		other state committees
+state_LA	states	State committees and candidates	0	State committee (LA)		other state committees
+state_ME	states	State committees and candidates	0	State committee (ME)		other state committees
+state_MD	states	State committees and candidates	0	State committee (MD)		other state committees
+state_MA	states	State committees and candidates	0	State committee (MA)		other state committees
+state_MI	states	State committees and candidates	0	State committee (MI)		other state committees
+state_MN	states	State committees and candidates	0	State committee (MN)		other state committees
+state_MS	states	State committees and candidates	0	State committee (MS)		other state committees
+state_MO	states	State committees and candidates	0	State committee (MO)		other state committees
+state_MT	states	State committees and candidates	0	State committee (MT)		other state committees
+state_NE	states	State committees and candidates	0	State committee (NE)		other state committees
+state_NV	states	State committees and candidates	0	State committee (NV)		other state committees
+state_NH	states	State committees and candidates	0	State committee (NH)		other state committees
+state_NJ	states	State committees and candidates	0	State committee (NJ)		other state committees
+state_NM	states	State committees and candidates	0	State committee (NM)		other state committees
+state_NY	states	State committees and candidates	0	State committee (NY)		other state committees
+state_NC	states	State committees and candidates	0	State committee (NC)		other state committees
+state_ND	states	State committees and candidates	0	State committee (ND)		other state committees
+state_OH	states	State committees and candidates	0	State committee (OH)		other state committees
+state_OK	states	State committees and candidates	0	State committee (OK)		other state committees
+state_OR	states	State committees and candidates	0	State committee (OR)		other state committees
+state_PA	states	State committees and candidates	0	State committee (PA)		other state committees
+state_RI	states	State committees and candidates	0	State committee (RI)		other state committees
+state_SC	states	State committees and candidates	0	State committee (SC)		other state committees
+state_SD	states	State committees and candidates	0	State committee (SD)		other state committees
+state_TN	states	State committees and candidates	0	State committee (TN)		other state committees
+state_TX	states	State committees and candidates	0	State committee (TX)		other state committees
+state_UT	states	State committees and candidates	0	State committee (UT)		other state committees
+state_VT	states	State committees and candidates	0	State committee (VT)		other state committees
+state_VA	states	State committees and candidates	0	State committee (VA)		other state committees
+state_WA	states	State committees and candidates	0	State committee (WA)		other state committees
+state_WV	states	State committees and candidates	0	State committee (WV)		other state committees
+state_WI	states	State committees and candidates	0	State committee (WI)		other state committees
+state_WY	states	State committees and candidates	0	State committee (WY)		other state committees
+state_DC	states	State committees and candidates	0	State committee (DC)		other state committees

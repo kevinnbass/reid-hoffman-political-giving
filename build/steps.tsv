@@ -1,0 +1,20 @@
+step	grey_words	mark
+F1	its party as the FEC lists it is neither Democratic nor Republican	
+F1_other_party	its party as the FEC lists it is neither Democratic nor Republican	
+F2	a joint committee whose members are of both parties	
+F2c	a joint committee whose members' parties give no one side	
+F2d_YYYY	a joint committee whose members' parties give no one side	
+F3a	its own spending in the cycle was split between the sides	
+F3b	it spent only in primaries, for candidates of more than one party or for none	
+F3b_primary_only		primary only
+F3e	its own spending in the cycle gave no one side	
+F3f_YYYY	its own spending in the cycle gave no one side	
+F4_by_name		by name
+F5	no side found: no party of its own, no own spending in the cycle that gives a side, no party in its name	
+F5_source_party	the filing prints no party for it	
+earmark_words	a conduit line with no recipient named	
+F5_not_mapped	a conduit line with no recipient named	
+F6_F3a	its own spending was split between the sides	
+F6_F3b	spent only in primaries	
+F6_other_party	spent for or against candidates of neither party	
+F5_state_candidate_list	the state party table names no major party for it	
